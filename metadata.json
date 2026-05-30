@@ -1,0 +1,6 @@
+{
+  "name": "Midstream Pipeline",
+  "description": "Professional energy infrastructure and pipeline construction, maintenance, and consulting services in Bradenton, Florida.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
